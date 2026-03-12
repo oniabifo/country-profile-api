@@ -33,3 +33,14 @@ It normalizes the response into a cleaner contract and derives an additional fie
   "flag_url": "https://flagcdn.com/w320/ng.png",
   "borders_count": 4
 }
+
+Endpoints
+GET /health
+
+Returns a simple health response.
+
+Example response:
+
+{
+  "status": "ok"
+}
